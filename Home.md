@@ -10,7 +10,7 @@
 - [x] [赞赏页修改指引](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95-%E8%B5%9E%E8%B5%8F%E9%A1%B5-donate.html)
 - [x] [付款页修改指引](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95-%E4%BB%98%E6%AC%BE%E9%A1%B5-pay.html)
 - [x] [二维码生成页修改指引](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95-%E4%BA%8C%E7%BB%B4%E7%A0%81%E7%94%9F%E6%88%90-qr.html)
-- [ ] common.js 中内容修改指引
+- [x] [common.js 中内容修改指引](https://github.com/Jiaocz/Personal-page/wiki/-js-common.js%E7%9A%84%E8%A7%A3%E9%87%8A)
 - [ ] 模板中未添加的额外东西的添加指引
 
 **Wiki正在逐步编写中，请耐心等待**
