@@ -4,7 +4,11 @@
 
 各种介绍应该不用我多写了吧，想必也是从仓库首页过来的，如果没看过介绍，请 _[点击这里](https://github.com/Jiaocz/Personal-page#readme)_ 来跳转观看
 
+如果你是在Github观看，那么你可以在**右侧侧边栏**看到各个页面，如果不是，可以在下面看到链接。
+
 ---
+
+## Wiki进度
 
 - [x] [首页修改指引](https://github.com/Jiaocz/Personal-page/wiki/修改指引---index.html)
 - [x] [赞赏页修改指引](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95-%E8%B5%9E%E8%B5%8F%E9%A1%B5-donate.html)
