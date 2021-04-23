@@ -62,7 +62,7 @@ contacts:[
 ],
 ```
 数据格式如下
-- `name`: String 用于表示这个联系方式整体，便于程序定位
+- `name`: String 用于表示这个联系方式整体，便于程序定位， **非空且不同**
 - `icon`: String 用于展示图标，是一个class的值，使用fontawesome图标
 - `desc`: String 描述信息，最好填上，用于一些有的没的的用处
 - `content`: String 联系方式所展示的内容，HTML，具体作用可以点击模板展示页中底部三个按钮查看具体效果
