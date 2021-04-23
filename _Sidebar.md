@@ -1,7 +1,9 @@
 # 页面内容指引
-[首页内容指引index.html](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95---index.html)
+- [首页内容指引index.html](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95---index.html)
 
 # 通用修改指引
-[加载动画LoadingAnimation](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95---index.html#%E5%8A%A0%E8%BD%BD%E5%8A%A8%E7%94%BB)
-[页脚修改Footer](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95---index.html#footer%E9%A1%B5%E8%84%9A)
-[过渡动画](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95---index.html#%E8%BF%87%E6%B8%A1%E5%8A%A8%E7%94%BB)
+- [加载动画LoadingAnimation](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95---index.html#%E5%8A%A0%E8%BD%BD%E5%8A%A8%E7%94%BB)
+
+- [页脚修改Footer](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95---index.html#footer%E9%A1%B5%E8%84%9A)
+
+- [过渡动画](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95---index.html#%E8%BF%87%E6%B8%A1%E5%8A%A8%E7%94%BB)
