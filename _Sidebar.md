@@ -1,7 +1,8 @@
 # 项目介绍
 - 项目详细介绍
 - [通过此仓库利用Github pages建立自己的网站](https://github.com/Jiaocz/Personal-page/wiki/%E4%BB%A5%E6%AD%A4%E6%A8%A1%E6%9D%BF%E4%B8%BA%E5%9F%BA%E7%A1%80%E9%80%9A%E8%BF%87GitHub-pages%E5%BB%BA%E7%AB%8B%E8%87%AA%E5%B7%B1%E7%9A%84%E7%BD%91%E9%A1%B5)
-*****
+
+
 - 如何提交代码
 
 # 页面内容指引
