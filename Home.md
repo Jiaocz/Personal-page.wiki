@@ -7,7 +7,7 @@
 ---
 
 - [x] [首页修改指引](https://github.com/Jiaocz/Personal-page/wiki/修改指引---index.html)
-- [ ] 赞赏页修改指引
+- [x] [赞赏页修改指引](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95-%E8%B5%9E%E8%B5%8F%E9%A1%B5-donate.html)
 - [ ] 付款页修改指引
 - [ ] 二维码生成页修改指引
 - [ ] common.js 中内容修改指引
