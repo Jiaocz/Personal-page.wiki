@@ -6,6 +6,15 @@
 
 ---
 
+- [x] [首页修改指引](https://github.com/Jiaocz/Personal-page/wiki/修改指引---index.html)
+- [ ] 赞赏页修改指引
+- [ ] 付款页修改指引
+- [ ] 二维码生成页修改指引
+- [ ] common.js 中内容修改指引
+- [ ] 模板中未添加的额外东西的添加指引
+
 **Wiki正在逐步编写中，请耐心等待**
 
 Credits: [Link here](https://github.com/Jiaocz/Personal-page#credits)
+
+仓库遵循GPL-3.0协议，您可以自由修改，用于商业、个人或专利用途，自由分发，但是 **不能闭源（虽然我也不知道这咋闭源，但是理论上来说类似js加密也是不推荐的），并且以相同方式分发** ，如果可以的话，可以在适当的位置署名作者，感谢支持。
