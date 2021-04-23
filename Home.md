@@ -16,7 +16,7 @@
 - [x] [二维码生成页修改指引](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95-%E4%BA%8C%E7%BB%B4%E7%A0%81%E7%94%9F%E6%88%90-qr.html)
 - [x] [common.js 中内容修改指引](https://github.com/Jiaocz/Personal-page/wiki/-js-common.js%E7%9A%84%E8%A7%A3%E9%87%8A)
 - [x] [模板中未添加的额外东西的添加指引](https://github.com/Jiaocz/Personal-page/wiki/%E8%A2%AB%E5%88%A0%E5%8E%BB%E7%9A%84%E5%86%85%E5%AE%B9)
-- [ ] 模板特色
+- [ ] 此web模板的特色
 - [ ] [如何以此模板通过Github page建立自己的网页](https://github.com/Jiaocz/Personal-page/wiki/%E4%BB%A5%E6%AD%A4%E6%A8%A1%E6%9D%BF%E4%B8%BA%E5%9F%BA%E7%A1%80%E9%80%9A%E8%BF%87GitHub-pages%E5%BB%BA%E7%AB%8B%E8%87%AA%E5%B7%B1%E7%9A%84%E7%BD%91%E9%A1%B5)
 - [ ] 如何向此仓库提交代码
 
