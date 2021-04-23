@@ -2,6 +2,7 @@
 - [首页内容修改指引index.html](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95---index.html)
 - [赞赏页内容修改指引donate.html](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95-%E8%B5%9E%E8%B5%8F%E9%A1%B5-donate.html)
 - [付款页内容修改指引pay.html](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95-%E4%BB%98%E6%AC%BE%E9%A1%B5-pay.html)
+- [二维码生成页内容修改指引qr.html](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95-%E4%BA%8C%E7%BB%B4%E7%A0%81%E7%94%9F%E6%88%90-qr.html)
 
 # 通用修改指引
 - [加载动画LoadingAnimation](https://github.com/Jiaocz/Personal-page/wiki/%E4%BF%AE%E6%94%B9%E6%8C%87%E5%BC%95---index.html#%E5%8A%A0%E8%BD%BD%E5%8A%A8%E7%94%BB)
