@@ -4,7 +4,7 @@
 
 各种介绍应该不用我多写了吧，想必也是从仓库首页过来的，如果没看过介绍，请 _[点击这里](https://github.com/Jiaocz/Personal-page#readme)_ 来跳转观看
 
-如果你是在Github观看，那么你可以在**右侧侧边栏**看到各个页面，如果不是，可以在下面看到链接。
+如果你是在Github观看，那么你可以在**右侧侧边栏**看到各个页面（移动端在页面底部），如果不是，可以在下面看到链接。
 
 ---
 
@@ -18,7 +18,7 @@
 - [x] [模板中未添加的额外东西的添加指引](https://github.com/Jiaocz/Personal-page/wiki/%E8%A2%AB%E5%88%A0%E5%8E%BB%E7%9A%84%E5%86%85%E5%AE%B9)
 - [ ] 此web模板的特色
 - [x] [如何以此模板通过Github page建立自己的网页](https://github.com/Jiaocz/Personal-page/wiki/%E4%BB%A5%E6%AD%A4%E6%A8%A1%E6%9D%BF%E4%B8%BA%E5%9F%BA%E7%A1%80%E9%80%9A%E8%BF%87GitHub-pages%E5%BB%BA%E7%AB%8B%E8%87%AA%E5%B7%B1%E7%9A%84%E7%BD%91%E9%A1%B5)
-- [ ] 如何向此仓库提交代码
+- [x] [如何向此仓库提交代码](https://github.com/Jiaocz/Personal-page/wiki/How-to-contribute)
 
 **Wiki会慢慢完善的，如有需要，请去[Issue](https://github.com/Jiaocz/Personal-page/issues)提交**
 
