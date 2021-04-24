@@ -2,7 +2,7 @@
 
 本仓库为某人的个人网页经去除专有信息后发布的模板仓库，您可以根据Wiki的指引修改其中的信息进而发布您自己的网页。
 
-各种介绍应该不用我多写了吧，想必也是从仓库首页过来的，如果没看过介绍，请 _[点击这里](https://github.com/Jiaocz/Personal-page#readme)_ 来跳转观看
+各种介绍应该不用我多写了吧，想必也是从仓库首页过来的，如果没看过介绍，请 _[点击这里](https://github.com/Jiaocz/Personal-page#readme)_ 来跳转观看或[观看详细介绍](https://github.com/Jiaocz/Personal-page/wiki/%E4%B8%AA%E4%BA%BA%E4%BB%8B%E7%BB%8D%E6%A8%A1%E6%9D%BF%E8%AF%A6%E7%BB%86%E4%BB%8B%E7%BB%8D)
 
 如果你是在Github观看，那么你可以在**右侧侧边栏**看到各个页面（移动端在页面底部），如果不是，可以在下面看到链接。
 
