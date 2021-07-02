@@ -3,6 +3,12 @@
 
 **common.js** 在页面底部被引用。
 
+* 加载动画中摇晃手机中的彩蛋
+页面加载中会导入`/js/loader.js`文件，这是一个接收摇晃手机并产生对应事件的文件。自第十五行起即为摇晃事件需要执行的代码，其他为判断是否摇晃设备代码。
+原理可以查看[基于html5重力感应DeviceMotionEvent事件监听手机摇晃](https://www.cnblogs.com/ypppt/p/13055153.html)，其产生的样式可以对比[Loading Animation Ⅲ](https://codepen.io/Orangii/pen/XWRbxWR)。如果想修改灵敏值，可以修改文件中ShakeThreshold值。
+
+目前并不是所有浏览器都支持摇晃操作，详见[CanIUse](https://www.caniuse.com/?search=devicemotion).
+
 * 页面加载完成后的动作
 在页面加载完成后会执行每个页面里都写了的 `loaded()` 函数
 ```js
