@@ -27,6 +27,8 @@ body.is-preload *, body.is-preload *:before:not(.loader), body.is-preload *:afte
 }
 ```
 
+**2021年7月2日新增在加载动画中摇一摇会出现倾倒的效果动画**，实现过程、原理、源码等请参考[js common.js的解释](https://github.com/Jiaocz/Personal-page/wiki/js-common.js%E7%9A%84%E8%A7%A3%E9%87%8A)中的内容
+
 ## 首页直接展示的内容
 在section#main中，你可以直接看到相关内容并修改。
 
